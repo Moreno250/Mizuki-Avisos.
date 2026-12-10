@@ -1,0 +1,143 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: #fff;
+    background:
+        radial-gradient(ellipse at top, #54106e 0%, transparent 45%),
+        radial-gradient(ellipse at bottom, #380b50 0%, transparent 50%),
+        #090510;
+    background-attachment: fixed;
+}
+
+.topo {
+    text-align: center;
+    padding: 55px 20px 35px;
+}
+
+.topo h1 {
+    font-size: 38px;
+    color: #ff8bea;
+    text-shadow:
+        0 0 8px #ff4de1,
+        0 0 20px #bd32ff,
+        0 0 40px #8b20ff;
+}
+
+.topo p {
+    margin-top: 12px;
+    color: #e6aaff;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+.aviso-principal {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(
+        145deg,
+        #170b25,
+        #100817,
+        #210d31
+    );
+    border: 2px solid #d84cff;
+    border-radius: 28px;
+    padding: 30px;
+    box-shadow:
+        0 0 10px #e34bff,
+        0 0 25px rgba(211, 54, 255, 0.5),
+        inset 0 0 25px rgba(177, 40, 255, 0.12);
+}
+
+.categoria {
+    display: inline-block;
+    padding: 10px 17px;
+    border: 1px solid #ff80ed;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #8b20b9, #e12ba8);
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    box-shadow: 0 0 15px #c52bff;
+}
+
+h2 {
+    margin-top: 25px;
+    color: #ff9bec;
+    font-size: 27px;
+    text-shadow: 0 0 12px #d52cff;
+}
+
+.data {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 12px 20px;
+    border: 1px solid #e45bff;
+    border-radius: 30px;
+    background: #321044;
+    color: #fff;
+    box-shadow: 0 0 12px #b72bff;
+}
+
+.conteudo {
+    margin-top: 30px;
+    padding: 20px;
+    border: 1px solid rgba(222, 105, 255, 0.6);
+    border-radius: 20px;
+    background: rgba(5, 2, 12, 0.7);
+    line-height: 1.9;
+    color: #f5eaff;
+}
+
+.conteudo p {
+    margin-bottom: 18px;
+}
+
+.conteudo p::before {
+    content: "🌸 ";
+}
+
+footer {
+    margin-top: 28px;
+    padding: 18px;
+    border-top: 2px solid #d64bff;
+    border-bottom: 2px solid #d64bff;
+    border-radius: 12px;
+    text-align: center;
+    color: #ff9bea;
+    font-weight: bold;
+    text-shadow: 0 0 10px #e52cff;
+    box-shadow: 0 0 12px rgba(205, 50, 255, 0.3);
+}
+
+@media (max-width: 480px) {
+    .topo h1 {
+        font-size: 30px;
+    }
+
+    .aviso-principal {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    .conteudo {
+        padding: 15px;
+    }
+}
+
